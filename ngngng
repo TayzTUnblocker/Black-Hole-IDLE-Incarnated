@@ -1,0 +1,7 @@
+echo "# Black-Hole-IDLE-Incarnated" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/TayzTUnblocker/Black-Hole-IDLE-Incarnated.git
+git push -u origin main
